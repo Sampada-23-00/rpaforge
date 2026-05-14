@@ -4,7 +4,7 @@ Essential information for AI coding agents working on RPAForge.
 
 ## Project Overview
 
-RPAForge is an Open Source RPA Studio. It provides a visual process designer, recorder, debugger, and orchestrator for RPA automation.
+RPAForge is an open-source RPA Studio. It provides a visual process designer, recorder, debugger, and orchestrator for RPA automation.
 
 **Current Version**: v0.3.1
 
@@ -29,7 +29,7 @@ cd packages/studio && pnpm test        # UI tests
 
 ## Security (v0.3.1)
 
-Critical security vulnerabilities have been addressed:
+Several critical security vulnerabilities have been addressed:
 
 - **SQL Injection Prevention**: Table name validation in Database library
 - **Unsafe getattr Prevention**: Library/activity name validation in Executor
@@ -78,7 +78,7 @@ rpaforge/
 │   │       ├── stores/          # Zustand state
 │   │       └── hooks/           # Custom hooks
 │   │
-│   └── orchestrator/            # Control Tower (future)
+│   └── orchestrator/            # Control Tower (planned future component)
 └── docs/
 ```
 
@@ -91,7 +91,7 @@ rpaforge/
 - **Imports**: isort with hanging grid grouped style (multi_line_output=5)
 - **Type hints**: Required for all public APIs
 - **Docstrings**: PEP-257 style for public APIs
-- **Comments**: No comments unless requested
+- **Comments**: Avoid comments unless explicitly requested.
 
 ```python
 from __future__ import annotations
@@ -155,9 +155,9 @@ export function MyComponent({ title, onAction }: ComponentProps) {
 
 ### Error Handling
 
-- Follow Python conventions with type hints
-- Use exception hierarchy from the standard library
-- Log errors appropriately for debugging
+- Follow Python conventions with type hints.
+- Use exception hierarchy from the standard library.
+- Log errors appropriately to assist with debugging.
 
 ### Naming Conventions
 
@@ -215,4 +215,4 @@ class TestClassName:
 - Run `pytest packages/` to verify Python changes
 - Run `pnpm test` in packages/studio to verify UI changes
 - Maintain backward compatibility
-- Python 3.10+ required (supports 3.10, 3.11, 3.12, 3.13)
+- Python 3.10 or later is required (supports 3.10, 3.11, 3.12, 3.13)
